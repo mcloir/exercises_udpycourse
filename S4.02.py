@@ -1,0 +1,6 @@
+print('hey man, what is the value of 1/3?')
+div = input()
+print(type(div))
+div = float(div)
+print(div, type(div))
+print('thank you man')

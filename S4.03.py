@@ -1,0 +1,5 @@
+print('Ei, doido... digite três números inteiros que eu vou somá-los:')
+n1 = int(input())
+n2 = int(input())
+n3 = int(input())
+print(f'Mister M, o resultado é {n1 + n2 + n3}.')
